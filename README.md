@@ -81,7 +81,7 @@ npx freemotion render ThreeScene --gl swangle   # headless machines without a GP
 
 ### Output formats
 
-The renderer in freemotion 0.2.3 supports these formats:
+The renderer in freemotion 0.2.4 supports these formats:
 
 | Format | Encodings | Notes |
 |---|---|---|
