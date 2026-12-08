@@ -5,6 +5,7 @@ import { DataStory } from './data-story/DataStory';
 import { HelloWorld, type HelloWorldProps } from './hello/HelloWorld';
 import { MediaDemo, MEDIA_DEMO_DURATION } from './media/MediaDemo';
 import { Showcase, SHOWCASE_DURATION } from './showcase/Showcase';
+import { ThreeScene, THREE_SCENE_DURATION } from './three/ThreeScene';
 
 
 export const showcase = defineComposition({
@@ -56,5 +57,14 @@ export default [
     width: 1280,
     height: 720,
     durationInFrames: MEDIA_DEMO_DURATION,
+  }),
+  defineComposition({
+    id: 'ThreeScene',
+    folder: '3D',
+    component: ThreeScene,
+    fps: 30,
+    width: 1280,
+    height: 720,
+    durationInFrames: THREE_SCENE_DURATION,
   }),
 ];
