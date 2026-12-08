@@ -68,9 +68,20 @@ npx freemotion render MediaDemo                 # out/MediaDemo.mp4
 npx freemotion render MediaDemo --format mov   # out/MediaDemo.mov
 ```
 
+### 3D · `src/three`
+
+<img src="assets/three-scene.png" alt="A pink torus knot surrounded by a ring of colored cubes, with the caption React Three Fiber, driven by the frame." width="640">
+
+A React Three Fiber scene inside a composition, through [`@free-motion/three`](https://www.npmjs.com/package/@free-motion/three). `<ThreeCanvas>` advances the scene from the composition frame and holds each frame until it is drawn, so the knot, the ring of cubes and the camera move with `spring()` and `interpolate()` just like the DOM. The caption over it is regular HTML.
+
+```bash
+npx freemotion render ThreeScene                # out/ThreeScene.mp4
+npx freemotion render ThreeScene --gl swangle   # headless machines without a GPU
+```
+
 ### Output formats
 
-The renderer in freemotion 0.2.1 supports these formats:
+The renderer in freemotion 0.2.3 supports these formats:
 
 | Format | Encodings | Notes |
 |---|---|---|
